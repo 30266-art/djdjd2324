@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ประวัติส่วนตัว | Student Portfolio</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Sarabun:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <style>body{font-family:'Sarabun',sans-serif}</style>
+</head>
+<body class="bg-gray-100 text-gray-800">
+
+  <!-- ===== NAVBAR (เหมือนกันทุกหน้า) ===== -->
+  <header class="sticky top-0 z-40 bg-white/95 backdrop-blur border-b border-gray-200">
+    <nav class="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between">
+      <a href="index.html" class="font-bold text-lg text-gray-900">สมชาย <span class="text-gray-500">Portfolio</span></a>
+      <button id="menuBtn" class="md:hidden p-2 text-gray-700" aria-label="เมนู">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" d="M4 6h16M4 12h16M4 18h16"/></svg>
+      </button>
+      <ul id="menu" class="hidden md:flex gap-6 text-sm font-medium absolute md:static top-16 left-0 right-0 bg-white md:bg-transparent flex-col md:flex-row p-4 md:p-0 border-b md:border-0 border-gray-200">
+        <li><a href="index.html" class="block pb-1 border-b-2 border-transparent text-gray-500 hover:text-gray-900">หน้าแรก</a></li>
+        <li><a href="about.html" class="block pb-1 border-b-2 border-gray-900 text-gray-900">ประวัติส่วนตัว</a></li>
+        <li><a href="projects.html" class="block pb-1 border-b-2 border-transparent text-gray-500 hover:text-gray-900">ผลงาน</a></li>
+        <li><a href="activities.html" class="block pb-1 border-b-2 border-transparent text-gray-500 hover:text-gray-900">กิจกรรม/เกียรติบัตร</a></li>
+        <li><a href="contact.html" class="block pb-1 border-b-2 border-transparent text-gray-500 hover:text-gray-900">ติดต่อ</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="max-w-6xl mx-auto px-4 py-14">
+    <h1 class="text-3xl md:text-4xl font-bold text-gray-900">ประวัติส่วนตัว</h1>
+    <p class="text-gray-500 mt-1">รู้จักผมให้มากขึ้น</p>
+
+    <div class="mt-10 grid lg:grid-cols-5 gap-10">
+      <!-- รูปภาพ -->
+      <div class="lg:col-span-2 space-y-4">
+        <!-- เปลี่ยนเป็นรูปถ่ายของคุณ/บรรยากาศการเรียน: images/about-1.jpg -->
+        <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=800&q=80" alt="บรรยากาศการเรียน" onerror="this.onerror=null;this.src='https://placehold.co/800x800/e5e7eb/6b7280?text=About'" class="w-full aspect-square object-cover rounded-2xl shadow-md">
+        <!-- เปลี่ยนเป็นรูปบรรยากาศการเรียนรูปที่ 2: images/about-2.jpg -->
+        <img src="https://images.unsplash.com/photo-1513258496099-48168024aec0?auto=format&fit=crop&w=800&q=80" alt="การอ่านหนังสือ" onerror="this.onerror=null;this.src='https://placehold.co/800x450/e5e7eb/6b7280?text=Study'" class="w-full aspect-video object-cover rounded-2xl shadow-md">
+      </div>
+
+      <!-- เนื้อหา -->
+      <div class="lg:col-span-3 space-y-8">
+        <section class="bg-white rounded-2xl p-6 shadow-sm">
+          <h2 class="text-xl font-semibold text-gray-900 mb-3">ข้อมูลส่วนตัว</h2>
+          <dl class="grid sm:grid-cols-2 gap-x-6 gap-y-2 text-sm">
+            <div><dt class="text-gray-500">ชื่อ-นามสกุล</dt><dd class="font-medium">สมชาย ใจดี</dd></div>
+            <div><dt class="text-gray-500">วันเกิด</dt><dd class="font-medium">1 มกราคม 2551</dd></div>
+            <div><dt class="text-gray-500">โรงเรียน</dt><dd class="font-medium">โรงเรียนตัวอย่างวิทยา</dd></div>
+            <div><dt class="text-gray-500">แผนการเรียน</dt><dd class="font-medium">วิทย์-คณิต</dd></div>
+          </dl>
+          <p class="mt-4 text-gray-600 leading-relaxed">ผมเป็นคนชอบแก้ปัญหาและสนใจเทคโนโลยี ตั้งแต่มัธยมต้นเริ่มเขียนโปรแกรมเล็กๆ เพื่อช่วยงานในชีวิตประจำวัน และต่อยอดเป็นโครงงานที่ได้ลงมือทำจริงจนถึงปัจจุบัน</p>
+        </section>
+
+        <section class="bg-white rounded-2xl p-6 shadow-sm">
+          <h2 class="text-xl font-semibold text-gray-900 mb-4">ข้อมูลการศึกษา</h2>
+          <ol class="relative border-l-2 border-gray-300 ml-2 space-y-5">
+            <li class="ml-5">
+              <span class="absolute -left-[7px] w-3 h-3 bg-gray-800 rounded-full mt-1.5"></span>
+              <p class="font-medium">มัธยมศึกษาตอนปลาย · โรงเรียนตัวอย่างวิทยา</p>
+              <p class="text-sm text-gray-500">2566 – ปัจจุบัน · แผนการเรียนวิทย์-คณิต</p>
+              <p class="mt-1 inline-block text-sm bg-gray-800 text-white px-3 py-1 rounded-full">GPAX 3.85</p>
+            </li>
+            <li class="ml-5">
+              <span class="absolute -left-[7px] w-3 h-3 bg-gray-400 rounded-full mt-1.5"></span>
+              <p class="font-medium">มัธยมศึกษาตอนต้น · โรงเรียนตัวอย่างศึกษา</p>
+              <p class="text-sm text-gray-500">2563 – 2565 · GPA 3.90</p>
+            </li>
+          </ol>
+        </section>
+
+        <section class="bg-white rounded-2xl p-6 shadow-sm">
+          <h2 class="text-xl font-semibold text-gray-900 mb-3">Statement of Purpose</h2>
+          <blockquote class="border-l-4 border-gray-400 pl-4 text-gray-600 leading-relaxed italic">
+            ผมเชื่อว่าเทคโนโลยีที่ดีควรช่วยให้ชีวิตผู้คนง่ายขึ้น ผมจึงตั้งใจศึกษาต่อด้านวิศวกรรมคอมพิวเตอร์ เพื่อพัฒนาทักษะการออกแบบระบบและการแก้ปัญหาอย่างเป็นระบบ และนำความรู้กลับไปสร้างนวัตกรรมที่เป็นประโยชน์ต่อชุมชนและสังคมไทย
+          </blockquote>
+        </section>
+
+        <section class="bg-white rounded-2xl p-6 shadow-sm">
+          <h2 class="text-xl font-semibold text-gray-900 mb-4">ทักษะความสามารถ</h2>
+          <div class="grid grid-cols-2 sm:grid-cols-3 gap-4">
+            <div class="text-center p-4 rounded-xl bg-gray-100">
+              <svg class="w-8 h-8 mx-auto text-gray-700" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M8 9l-4 3 4 3M16 9l4 3-4 3M13 6l-2 12"/></svg>
+              <p class="mt-2 text-sm font-medium">เขียนโปรแกรม</p><p class="text-xs text-gray-500">Python, JavaScript</p>
+            </div>
+            <div class="text-center p-4 rounded-xl bg-gray-100">
+              <svg class="w-8 h-8 mx-auto text-gray-700" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 3v2m6-2v2M9 19v2m6-2v2M3 9h2m-2 6h2m14-6h2m-2 6h2M7 7h10v10H7z"/></svg>
+              <p class="mt-2 text-sm font-medium">อิเล็กทรอนิกส์</p><p class="text-xs text-gray-500">Arduino, IoT</p>
+            </div>
+            <div class="text-center p-4 rounded-xl bg-gray-100">
+              <svg class="w-8 h-8 mx-auto text-gray-700" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 7h6m-6 4h6m-6 4h3M5 3h14a1 1 0 011 1v16a1 1 0 01-1 1H5a1 1 0 01-1-1V4a1 1 0 011-1z"/></svg>
+              <p class="mt-2 text-sm font-medium">คณิตศาสตร์</p><p class="text-xs text-gray-500">แคลคูลัส สถิติ</p>
+            </div>
+            <div class="text-center p-4 rounded-xl bg-gray-100">
+              <svg class="w-8 h-8 mx-auto text-gray-700" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 5h12M9 3v2m1.05 12.5A18 18 0 015 5m4 8c1.5 2 3.5 3.5 6 4.5M12 21l5-11 5 11m-8-3h6"/></svg>
+              <p class="mt-2 text-sm font-medium">ภาษาอังกฤษ</p><p class="text-xs text-gray-500">IELTS 6.5</p>
+            </div>
+            <div class="text-center p-4 rounded-xl bg-gray-100">
+              <svg class="w-8 h-8 mx-auto text-gray-700" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M17 20h5v-2a4 4 0 00-3-3.87M9 20H4v-2a4 4 0 013-3.87m10-6.13a3 3 0 11-6 0 3 3 0 016 0zm-8 0a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+              <p class="mt-2 text-sm font-medium">ทำงานเป็นทีม</p><p class="text-xs text-gray-500">ภาวะผู้นำ</p>
+            </div>
+            <div class="text-center p-4 rounded-xl bg-gray-100">
+              <svg class="w-8 h-8 mx-auto text-gray-700" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 3l2.5 5 5.5.8-4 3.9.9 5.5-4.9-2.6-4.9 2.6.9-5.5-4-3.9 5.5-.8z"/></svg>
+              <p class="mt-2 text-sm font-medium">การนำเสนอ</p><p class="text-xs text-gray-500">พูดหน้าชั้น/เวที</p>
+            </div>
+          </div>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <!-- ===== FOOTER (เหมือนกันทุกหน้า) ===== -->
+  <footer class="bg-gray-900 text-gray-400 mt-8">
+    <div class="max-w-6xl mx-auto px-4 py-8 flex flex-col md:flex-row items-center justify-between gap-4 text-sm">
+      <p>© 2026 สมชาย ใจดี · Student Portfolio</p>
+      <ul class="flex gap-5">
+        <li><a href="index.html" class="hover:text-white">หน้าแรก</a></li>
+        <li><a href="about.html" class="hover:text-white">ประวัติ</a></li>
+        <li><a href="projects.html" class="hover:text-white">ผลงาน</a></li>
+        <li><a href="activities.html" class="hover:text-white">กิจกรรม</a></li>
+        <li><a href="contact.html" class="hover:text-white">ติดต่อ</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('menuBtn').addEventListener('click', function () {
+      document.getElementById('menu').classList.toggle('hidden');
+      document.getElementById('menu').classList.toggle('flex');
+    });
+  </script>
+</body>
+</html>
